@@ -2,12 +2,12 @@
     "version": 3,
     "asset": "IR_GOLD_18K",
     "unit": "toman_per_gram",
-    "valid": true,
-    "stale": false,
-    "price": 26167200,
+    "valid": false,
+    "stale": true,
+    "price": null,
     "primary_source": "tgju",
-    "published_at": "2026-12-05T19:08:04+03:30",
-    "published_unix": 1796485084,
+    "published_at": "2026-12-05T19:10:05+03:30",
+    "published_unix": 1796485205,
     "market": {
         "timezone": "Asia/Tehran",
         "expected_live": true,
@@ -16,14 +16,14 @@
     "sources": {
         "tgju": {
             "success": true,
-            "price": 26167200,
-            "source_timestamp": "2026-12-05 19:07:54",
-            "source_time": "۱۹:۰۷:۵۴",
-            "source_unix": 1796485074,
-            "source_age_minutes": 0.17000000000000001,
+            "price": 26837600,
+            "source_timestamp": "2026-12-03 00:00:00",
+            "source_time": "۱۲ آذر",
+            "source_unix": 1796243400,
+            "source_age_minutes": 4030.0700000000002,
             "max_age_minutes": 30,
-            "change_percent": 2.5600000000000001,
-            "stale": false,
+            "change_percent": 0,
+            "stale": true,
             "error": null
         },
         "tala": {
@@ -33,10 +33,13 @@
         }
     },
     "validation": {
-        "secondary_difference_percent": 0.871,
+        "secondary_difference_percent": 1.6413,
         "warning_threshold_percent": 1,
         "live_max_age_minutes": 30,
         "closed_max_age_minutes": 4320,
-        "warnings": []
+        "warnings": [
+            "TGJU quote age 4030.07 min exceeds allowed 30 min for live mode",
+            "Secondary source differs from TGJU by 1.641% (threshold 1.000%)"
+        ]
     }
 }
