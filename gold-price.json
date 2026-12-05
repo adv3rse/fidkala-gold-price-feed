@@ -4,10 +4,10 @@
     "unit": "toman_per_gram",
     "valid": true,
     "stale": false,
-    "price": 26029600,
+    "price": 26027500,
     "primary_source": "tgju",
-    "published_at": "2026-12-05T15:38:14+03:30",
-    "published_unix": 1796472494,
+    "published_at": "2026-12-05T15:40:06+03:30",
+    "published_unix": 1796472606,
     "market": {
         "timezone": "Asia/Tehran",
         "expected_live": true,
@@ -16,13 +16,13 @@
     "sources": {
         "tgju": {
             "success": true,
-            "price": 26029600,
-            "source_timestamp": "2026-12-05 15:37:45",
-            "source_time": "۱۵:۳۷:۴۵",
-            "source_unix": 1796472465,
-            "source_age_minutes": 0.47999999999999998,
+            "price": 26027500,
+            "source_timestamp": "2026-12-05 15:39:43",
+            "source_time": "۱۵:۳۹:۴۳",
+            "source_unix": 1796472583,
+            "source_age_minutes": 0.37,
             "max_age_minutes": 30,
-            "change_percent": 3.1000000000000001,
+            "change_percent": 3.1099999999999999,
             "stale": false,
             "error": null
         },
@@ -33,12 +33,12 @@
         }
     },
     "validation": {
-        "secondary_difference_percent": 1.3922000000000001,
+        "secondary_difference_percent": 1.4001999999999999,
         "warning_threshold_percent": 1,
         "live_max_age_minutes": 30,
         "closed_max_age_minutes": 4320,
         "warnings": [
-            "Secondary source differs from TGJU by 1.392% (threshold 1.000%)"
+            "Secondary source differs from TGJU by 1.400% (threshold 1.000%)"
         ]
     }
 }
