@@ -6,8 +6,8 @@
     "stale": false,
     "price": 26342800,
     "primary_source": "tgju",
-    "published_at": "2026-12-09T20:20:06+03:30",
-    "published_unix": 1796835006,
+    "published_at": "2026-12-09T20:22:04+03:30",
+    "published_unix": 1796835124,
     "market": {
         "timezone": "Asia/Tehran",
         "expected_live": true,
@@ -20,7 +20,7 @@
             "source_timestamp": "2026-12-09 19:59:49",
             "source_time": "۱۹:۵۹:۴۹",
             "source_unix": 1796833789,
-            "source_age_minutes": 20.27,
+            "source_age_minutes": 22.25,
             "max_age_minutes": 30,
             "change_percent": 0.76000000000000001,
             "stale": false,
@@ -28,12 +28,12 @@
         },
         "tala": {
             "success": true,
-            "price": 26244748,
+            "price": 26223972,
             "error": null
         }
     },
     "validation": {
-        "secondary_difference_percent": 0.37219999999999998,
+        "secondary_difference_percent": 0.4511,
         "warning_threshold_percent": 1,
         "live_max_age_minutes": 30,
         "closed_max_age_minutes": 4320,
