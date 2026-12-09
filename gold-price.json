@@ -2,29 +2,29 @@
     "version": 3,
     "asset": "IR_GOLD_18K",
     "unit": "toman_per_gram",
-    "valid": true,
-    "stale": false,
-    "price": 26431300,
+    "valid": false,
+    "stale": true,
+    "price": null,
     "primary_source": "tgju",
-    "published_at": "2026-12-09T17:38:06+03:30",
-    "published_unix": 1796825286,
+    "published_at": "2026-12-09T17:40:05+03:30",
+    "published_unix": 1796825405,
     "market": {
         "timezone": "Asia/Tehran",
-        "expected_live": true,
-        "freshness_mode": "live"
+        "expected_live": null,
+        "freshness_mode": null
     },
     "sources": {
         "tgju": {
-            "success": true,
-            "price": 26431300,
-            "source_timestamp": "2026-12-09 17:37:37",
-            "source_time": "۱۷:۳۷:۳۷",
-            "source_unix": 1796825257,
-            "source_age_minutes": 0.47999999999999998,
-            "max_age_minutes": 30,
-            "change_percent": 1.1000000000000001,
+            "success": false,
+            "price": null,
+            "source_timestamp": null,
+            "source_time": null,
+            "source_unix": null,
+            "source_age_minutes": null,
+            "max_age_minutes": null,
+            "change_percent": null,
             "stale": false,
-            "error": null
+            "error": "Invalid JSON from TGJU"
         },
         "tala": {
             "success": true,
@@ -33,7 +33,7 @@
         }
     },
     "validation": {
-        "secondary_difference_percent": 0.49619999999999997,
+        "secondary_difference_percent": null,
         "warning_threshold_percent": 1,
         "live_max_age_minutes": 30,
         "closed_max_age_minutes": 4320,
