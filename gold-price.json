@@ -4,10 +4,10 @@
     "unit": "toman_per_gram",
     "valid": true,
     "stale": false,
-    "price": 25821600,
+    "price": 25821800,
     "primary_source": "tgju",
-    "published_at": "2026-12-13T12:02:14+03:30",
-    "published_unix": 1797150734,
+    "published_at": "2026-12-13T12:04:04+03:30",
+    "published_unix": 1797150844,
     "market": {
         "timezone": "Asia/Tehran",
         "expected_live": true,
@@ -16,29 +16,27 @@
     "sources": {
         "tgju": {
             "success": true,
-            "price": 25821600,
-            "source_timestamp": "2026-12-13 12:01:27",
-            "source_time": "۱۲:۰۱:۲۷",
-            "source_unix": 1797150687,
-            "source_age_minutes": 0.62,
+            "price": 25821800,
+            "source_timestamp": "2026-12-13 12:03:33",
+            "source_time": "۱۲:۰۳:۳۳",
+            "source_unix": 1797150813,
+            "source_age_minutes": 0.52000000000000002,
             "max_age_minutes": 30,
             "change_percent": 0.85999999999999999,
             "stale": false,
             "error": null
         },
         "tala": {
-            "success": false,
-            "price": null,
-            "error": "cURL error 28: Connection timed out after 10002 milliseconds"
+            "success": true,
+            "price": 25769195,
+            "error": null
         }
     },
     "validation": {
-        "secondary_difference_percent": null,
+        "secondary_difference_percent": 0.20369999999999999,
         "warning_threshold_percent": 1,
         "live_max_age_minutes": 30,
         "closed_max_age_minutes": 4320,
-        "warnings": [
-            "tala.ir secondary source unavailable"
-        ]
+        "warnings": []
     }
 }
