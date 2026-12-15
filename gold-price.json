@@ -6,8 +6,8 @@
     "stale": false,
     "price": 24624600,
     "primary_source": "tgju",
-    "published_at": "2026-12-15T09:00:06+03:30",
-    "published_unix": 1797312606,
+    "published_at": "2026-12-15T09:04:05+03:30",
+    "published_unix": 1797312845,
     "market": {
         "timezone": "Asia/Tehran",
         "expected_live": false,
@@ -20,7 +20,7 @@
             "source_timestamp": "2026-12-14 00:00:00",
             "source_time": "۲۳ آذر",
             "source_unix": 1797193800,
-            "source_age_minutes": 1980.0999999999999,
+            "source_age_minutes": 1984.0699999999999,
             "max_age_minutes": 4320,
             "change_percent": 0,
             "stale": false,
@@ -28,18 +28,18 @@
         },
         "tala": {
             "success": true,
-            "price": 24351771,
+            "price": 24167090,
             "error": null
         }
     },
     "validation": {
-        "secondary_difference_percent": 1.1080000000000001,
+        "secondary_difference_percent": 1.8579000000000001,
         "warning_threshold_percent": 1,
         "live_max_age_minutes": 30,
         "closed_max_age_minutes": 4320,
         "warnings": [
-            "Market is not expected live; using latest TGJU close (age 1980.10 min)",
-            "Secondary source differs from TGJU by 1.108% (threshold 1.000%)"
+            "Market is not expected live; using latest TGJU close (age 1984.07 min)",
+            "Secondary source differs from TGJU by 1.858% (threshold 1.000%)"
         ]
     }
 }
