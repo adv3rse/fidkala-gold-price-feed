@@ -6,8 +6,8 @@
     "stale": false,
     "price": 25140800,
     "primary_source": "tgju",
-    "published_at": "2026-12-19T04:06:05+03:30",
-    "published_unix": 1797640565,
+    "published_at": "2026-12-19T04:12:05+03:30",
+    "published_unix": 1797640925,
     "market": {
         "timezone": "Asia/Tehran",
         "expected_live": false,
@@ -20,7 +20,7 @@
             "source_timestamp": "2026-12-17 00:00:00",
             "source_time": "۲۶ آذر",
             "source_unix": 1797453000,
-            "source_age_minutes": 3126.0799999999999,
+            "source_age_minutes": 3132.0799999999999,
             "max_age_minutes": 4320,
             "change_percent": 0,
             "stale": false,
@@ -38,7 +38,7 @@
         "live_max_age_minutes": 30,
         "closed_max_age_minutes": 4320,
         "warnings": [
-            "Market is not expected live; using latest TGJU close (age 3126.08 min)"
+            "Market is not expected live; using latest TGJU close (age 3132.08 min)"
         ]
     }
 }
