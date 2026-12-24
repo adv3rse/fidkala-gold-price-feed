@@ -4,10 +4,10 @@
     "unit": "toman_per_gram",
     "valid": true,
     "stale": false,
-    "price": 24954700,
+    "price": 24950600,
     "primary_source": "tgju",
-    "published_at": "2026-12-24T14:30:11+03:30",
-    "published_unix": 1798110011,
+    "published_at": "2026-12-24T14:32:08+03:30",
+    "published_unix": 1798110128,
     "market": {
         "timezone": "Asia/Tehran",
         "expected_live": true,
@@ -16,13 +16,13 @@
     "sources": {
         "tgju": {
             "success": true,
-            "price": 24954700,
-            "source_timestamp": "2026-12-24 14:29:56",
-            "source_time": "۱۴:۲۹:۵۶",
-            "source_unix": 1798109996,
-            "source_age_minutes": 0.25,
+            "price": 24950600,
+            "source_timestamp": "2026-12-24 14:31:56",
+            "source_time": "۱۴:۳۱:۵۶",
+            "source_unix": 1798110116,
+            "source_age_minutes": 0.20000000000000001,
             "max_age_minutes": 30,
-            "change_percent": 0.33000000000000002,
+            "change_percent": 0.34999999999999998,
             "stale": false,
             "error": null
         },
@@ -33,7 +33,7 @@
         }
     },
     "validation": {
-        "secondary_difference_percent": 0.075600000000000001,
+        "secondary_difference_percent": 0.059200000000000003,
         "warning_threshold_percent": 1,
         "live_max_age_minutes": 30,
         "closed_max_age_minutes": 4320,
