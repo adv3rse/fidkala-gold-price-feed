@@ -6,8 +6,8 @@
     "stale": true,
     "price": null,
     "primary_source": "tgju",
-    "published_at": "2027-01-01T10:28:16+03:30",
-    "published_unix": 1798786696,
+    "published_at": "2027-01-01T10:30:17+03:30",
+    "published_unix": 1798786817,
     "market": {
         "timezone": "Asia/Tehran",
         "expected_live": null,
@@ -24,11 +24,11 @@
             "max_age_minutes": null,
             "change_percent": null,
             "stale": false,
-            "error": "cURL error 28: Operation timed out after 12002 milliseconds with 15898 bytes received"
+            "error": "cURL error 28: Operation timed out after 12002 milliseconds with 15896 bytes received"
         },
         "tala": {
             "success": true,
-            "price": 25212845,
+            "price": 25217462,
             "error": null
         }
     },
