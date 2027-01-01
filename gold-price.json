@@ -6,8 +6,8 @@
     "stale": true,
     "price": null,
     "primary_source": "tgju",
-    "published_at": "2027-01-01T10:58:16+03:30",
-    "published_unix": 1798788496,
+    "published_at": "2027-01-01T11:00:17+03:30",
+    "published_unix": 1798788617,
     "market": {
         "timezone": "Asia/Tehran",
         "expected_live": null,
@@ -28,7 +28,7 @@
         },
         "tala": {
             "success": true,
-            "price": 25148206,
+            "price": 25150515,
             "error": null
         }
     },
