@@ -6,8 +6,8 @@
     "stale": true,
     "price": null,
     "primary_source": "tgju",
-    "published_at": "2027-01-02T03:30:07+03:30",
-    "published_unix": 1798848007,
+    "published_at": "2027-01-02T03:36:05+03:30",
+    "published_unix": 1798848365,
     "market": {
         "timezone": "Asia/Tehran",
         "expected_live": null,
